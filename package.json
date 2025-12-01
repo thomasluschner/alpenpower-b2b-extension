@@ -1,0 +1,23 @@
+{
+  "name": "alpenpower-b2-b-extension",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "scripts": {
+    "shopify": "shopify",
+    "build": "shopify app build",
+    "dev": "shopify app dev",
+    "info": "shopify app info",
+    "generate": "shopify app generate",
+    "deploy": "shopify app deploy",
+    "activate": "node scripts/activate-cart-transform.mjs"
+  },
+  "dependencies": {},
+  "trustedDependencies": [
+    "@shopify/plugin-cloudflare"
+  ],
+  "author": "thomasluschner",
+  "private": true,
+  "workspaces": [
+    "extensions/*"
+  ]
+}

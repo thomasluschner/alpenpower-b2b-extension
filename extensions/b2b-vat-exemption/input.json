@@ -1,0 +1,72 @@
+{
+  "cart": {
+    "buyerIdentity": {
+      "customer": {
+        "id": "gid://shopify/Customer/1"
+      },
+      "purchasingCompany": {
+        "company": {
+          "id": "gid://shopify/Company/1",
+          "name": "Test GmbH"
+        },
+        "location": {
+          "id": "gid://shopify/CompanyLocation/1",
+          "name": "Hauptsitz Berlin",
+          "metafield": {
+            "value": "true"
+          }
+        }
+      }
+    },
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/1",
+        "quantity": 1,
+        "cost": {
+          "amountPerQuantity": {
+            "amount": "100.00"
+          }
+        },
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/1",
+          "product": {
+            "id": "gid://shopify/Product/1",
+            "metafield": {
+              "value": "false"
+            }
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/CartLine/2",
+        "quantity": 1,
+        "cost": {
+          "amountPerQuantity": {
+            "amount": "50.00"
+          }
+        },
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/2",
+          "product": {
+            "id": "gid://shopify/Product/2",
+            "metafield": {
+              "value": "true"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "localization": {
+    "country": {
+      "isoCode": "DE"
+    }
+  },
+  "shop": {
+    "metafield": {
+      "value": "[{\"country\":\"AT\",\"standard-rate\":20,\"reduced-rate\":13},{\"country\":\"BE\",\"standard-rate\":21,\"reduced-rate\":12},{\"country\":\"BG\",\"standard-rate\":20,\"reduced-rate\":9},{\"country\":\"HR\",\"standard-rate\":25,\"reduced-rate\":13},{\"country\":\"CY\",\"standard-rate\":19,\"reduced-rate\":9},{\"country\":\"CZ\",\"standard-rate\":21,\"reduced-rate\":12},{\"country\":\"DK\",\"standard-rate\":25,\"reduced-rate\":0},{\"country\":\"EE\",\"standard-rate\":24,\"reduced-rate\":9},{\"country\":\"FI\",\"standard-rate\":25.5,\"reduced-rate\":14},{\"country\":\"FR\",\"standard-rate\":20,\"reduced-rate\":10},{\"country\":\"DE\",\"standard-rate\":19,\"reduced-rate\":7},{\"country\":\"GR\",\"standard-rate\":24,\"reduced-rate\":13},{\"country\":\"HU\",\"standard-rate\":27,\"reduced-rate\":18},{\"country\":\"IE\",\"standard-rate\":23,\"reduced-rate\":13.5},{\"country\":\"IT\",\"standard-rate\":22,\"reduced-rate\":10},{\"country\":\"LV\",\"standard-rate\":21,\"reduced-rate\":12},{\"country\":\"LT\",\"standard-rate\":21,\"reduced-rate\":9},{\"country\":\"LU\",\"standard-rate\":17,\"reduced-rate\":8},{\"country\":\"MT\",\"standard-rate\":18,\"reduced-rate\":12},{\"country\":\"NL\",\"standard-rate\":21,\"reduced-rate\":9},{\"country\":\"PL\",\"standard-rate\":23,\"reduced-rate\":8},{\"country\":\"PT\",\"standard-rate\":23,\"reduced-rate\":13},{\"country\":\"RO\",\"standard-rate\":21,\"reduced-rate\":11},{\"country\":\"SK\",\"standard-rate\":23,\"reduced-rate\":19},{\"country\":\"SI\",\"standard-rate\":22,\"reduced-rate\":9.5},{\"country\":\"ES\",\"standard-rate\":21,\"reduced-rate\":10},{\"country\":\"SE\",\"standard-rate\":25,\"reduced-rate\":12}]"
+    }
+  }
+}

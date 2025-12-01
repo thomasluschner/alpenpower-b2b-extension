@@ -1,0 +1,22 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "767d5cb43310339345228216b8213333"
+name = "Alpenpower Extension"
+application_url = "https://alpenpower.com"
+embedded = true
+handle = "alpenpower-extension"
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2025-10"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_cart_transforms,write_cart_transforms,read_all_cart_transforms,read_companies,read_customers,write_customers,write_locations,read_locations,read_markets,write_markets,read_products,write_products"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [ ]

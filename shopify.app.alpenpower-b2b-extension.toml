@@ -1,0 +1,17 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "3914cb542e75ed22bd681f9b4d2bb61d"
+name = "Alpenpower B2B Extension"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+handle = "alpenpower-b2b-extension"
+
+[webhooks]
+api_version = "2026-01"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_all_cart_transforms,read_app_proxy,read_cart_transforms,read_companies,read_customer_data_erasure,read_customer_events,read_customers,read_discounts,read_discounts_allocator_functions,read_draft_orders,read_metaobject_definitions,read_metaobjects,read_online_store_pages,read_order_edits,read_orders,read_payment_customizations,read_products,read_themes,write_cart_transforms"
+
+[auth]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]

@@ -1,0 +1,22 @@
+api_version = "2025-10"
+
+[[extensions]]
+name = "B2B Vat Exemption"
+handle = "b2b-vat-exemption"
+type = "function"
+uid = "0c664c23-b3d5-2dd8-b5aa-f7081bf4e95b91f3af99"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.transform.run"
+  input_query = "src/cart_transform_run.graphql"
+  export = "cart_transform_run"
+
+  [extensions.build]
+  command = "cargo build --target=wasm32-unknown-unknown --release"
+  path = "target/wasm32-unknown-unknown/release/b2b-vat-exemption.wasm"
+  watch = [ "src/**/*.rs" ]
+
+  [extensions.ui.paths]
+  create = "/"
+  details = "/"

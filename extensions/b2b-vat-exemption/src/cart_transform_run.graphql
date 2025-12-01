@@ -1,0 +1,53 @@
+query CartTransformRunInput {
+  cart {
+    buyerIdentity {
+      customer {
+        id
+      }
+      purchasingCompany {
+        company {
+          id
+          name
+        }
+        location {
+          id
+          name
+          metafield(namespace: "alpenpwr", key: "taxexempt") {
+            value
+          }
+        }
+      }
+    }
+    lines {
+      id
+      quantity
+      cost {
+        amountPerQuantity {
+          amount
+        }
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          product {
+            id
+            metafield(namespace: "alpenpwr", key: "reduced") {
+              value
+            }
+          }
+        }
+      }
+    }
+  }
+  localization {
+    country {
+      isoCode
+    }
+  }
+  shop {
+    metafield(namespace: "alpenpwr", key: "steuersaetze") {
+      value
+    }
+  }
+}
